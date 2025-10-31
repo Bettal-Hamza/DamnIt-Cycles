@@ -1,0 +1,45 @@
+# Compiled binaries
+game
+fGame
+spining_tornado
+weapon_test
+
+# Object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Save data and high scores
+save.dat
+highscores.dat
+
+# Backup and temporary files
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build artifacts
+build/
+dist/
+
+# Logs
+*.log
+
+# Debug files
+*.dSYM/
